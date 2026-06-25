@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editkaro.in Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Editkaro.in home">
+      <span class="brand-mark">EK</span>
+      <span>Editkaro.in</span>
+    </a>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Mini project portfolio</p>
+        <h1>Editkaro.in</h1>
+        <p class="hero-text">
+          A student-built portfolio page for a video editing and social media marketing agency, with filters, video previews, and a clean responsive layout.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#work">Explore Portfolio</a>
+          <a class="ghost-button" href="#contact">Start a Project</a>
+        </div>
+      </div>
+
+      <div class="showreel reveal" aria-label="Animated video portfolio preview">
+        <div class="reel-top">
+          <span>Student Showreel Board</span>
+          <strong>09 categories</strong>
+        </div>
+        <div class="reel-grid">
+          <span class="tile tile-a"></span>
+          <span class="tile tile-b"></span>
+          <span class="tile tile-c"></span>
+          <span class="tile tile-d"></span>
+          <span class="tile tile-e"></span>
+          <span class="tile tile-f"></span>
+        </div>
+        <div class="timeline">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Service highlights">
+      <div class="ticker-track">
+        <span>Short-form Reels</span>
+        <span>YouTube Edits</span>
+        <span>Gaming Montages</span>
+        <span>Football Edits</span>
+        <span>eCommerce Ads</span>
+        <span>Documentary Style</span>
+        <span>Color Grading</span>
+        <span>Anime Videos</span>
+        <span>Paid Ads</span>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="Agency strengths">
+      <article>
+        <strong>45+</strong>
+        <span>Sample edits planned</span>
+      </article>
+      <article>
+        <strong>9</strong>
+        <span>Video categories</span>
+      </article>
+      <article>
+        <strong>3</strong>
+        <span>Responsive views</span>
+      </article>
+      <article>
+        <strong>JS</strong>
+        <span>Filters + popup</span>
+      </article>
+    </section>
+
+    <section class="portfolio-section" id="work">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Category-wise video work samples.</h2>
+      </div>
+
+      <div class="filter-shell reveal">
+        <div class="filters" role="tablist" aria-label="Filter portfolio videos">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="short">Short-form</button>
+          <button class="filter" type="button" data-filter="long">Long-form</button>
+          <button class="filter" type="button" data-filter="gaming">Gaming</button>
+          <button class="filter" type="button" data-filter="football">Football</button>
+          <button class="filter" type="button" data-filter="ecommerce">eCommerce</button>
+          <button class="filter" type="button" data-filter="documentary">Documentary</button>
+          <button class="filter" type="button" data-filter="grading">Color</button>
+          <button class="filter" type="button" data-filter="anime">Anime</button>
+          <button class="filter" type="button" data-filter="ads">Ads</button>
+        </div>
+      </div>
+
+      <div class="portfolio-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="process-section" id="process">
+      <div class="section-heading reveal">
+        <p class="eyebrow">How edits move</p>
+        <h2>A simple workflow for editing projects.</h2>
+      </div>
+      <div class="process-grid">
+        <article class="process-card reveal">
+          <span>01</span>
+          <h3>Hook Map</h3>
+          <p>We identify the first three seconds, pacing arc, and visual payoff before the edit begins.</p>
+        </article>
+        <article class="process-card reveal">
+          <span>02</span>
+          <h3>Edit Sprint</h3>
+          <p>Motion, captions, sound design, transitions, and grade are shaped for the target platform.</p>
+        </article>
+        <article class="process-card reveal">
+          <span>03</span>
+          <h3>Launch Pack</h3>
+          <p>Final videos are delivered with thumbnails, ratios, and ad-ready variants when needed.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">Ready when you are</p>
+        <h2>Want edits like these for your brand?</h2>
+        <a class="primary-button" href="mailto:hello@editkaro.in">hello@editkaro.in</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop"></div>
+    <article class="lightbox-card" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <button class="close-lightbox" type="button" aria-label="Close preview">x</button>
+      <div class="preview-screen">
+        <video id="lightbox-video" controls playsinline></video>
+      </div>
+      <div class="lightbox-copy">
+        <p class="eyebrow" id="lightbox-category"></p>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-description"></p>
+      </div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
